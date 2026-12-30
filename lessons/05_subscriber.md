@@ -53,4 +53,6 @@ python3 -m pytest -k distance_meter
 
 Then commit and sync it, as in lesson 3.
 
+**Extra:** find and repair [bug 5](fix_the_bug.md).
+
 Next: [services, parameters and launch files](06_services_parameters_launch.md).

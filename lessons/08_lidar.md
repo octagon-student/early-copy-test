@@ -84,4 +84,6 @@ python3 -m pytest -k stop_before_wall
 
 **Think about it:** what happens when only the blue box is in the way?
 
+**Extra:** find and repair [bug 8](fix_the_bug.md).
+
 Next: [camera](09_camera.md).

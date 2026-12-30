@@ -77,4 +77,6 @@ cd ~/ros2_ws/src/octagon-ros2-tutorials/robot_basics
 python3 -m pytest -k obstacle_position
 ```
 
+**Extra:** find and repair [bug 10](fix_the_bug.md).
+
 **That was part 2.** Your robot drives, sees and knows where its parts are. In part 3, it finds out where it is, and draws a map.

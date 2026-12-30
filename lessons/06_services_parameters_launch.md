@@ -58,4 +58,6 @@ This test starts your launch file for real and measures what the turtle does.
 
 **That was part 1.** You know nodes, topics, services, parameters and launch files. A real robot uses the same five ideas.
 
+**Extra:** find and repair [bug 6](fix_the_bug.md).
+
 Next, in part 2: [a robot in simulation](07_robot_in_simulation.md).

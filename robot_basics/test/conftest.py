@@ -25,6 +25,10 @@ def pytest_terminal_summary(terminalreporter):
     terminalreporter.section('Your score')
     for line in lines[2:]:
         terminalreporter.write_line(line.strip('| ').replace(' | ', ': '))
+    totals = os.environ.get('SCORE_FILE')   # set on GitHub, for your badge
+    if totals:
+        with open(totals, 'a', encoding='utf-8') as file:
+            file.write(f'{sum("✅" in line for line in lines)} {len(EXERCISES)}\n')
     page = os.environ.get('GITHUB_STEP_SUMMARY')
     if page:
         with open(page, 'a', encoding='utf-8') as file:

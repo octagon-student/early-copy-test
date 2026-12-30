@@ -68,4 +68,6 @@ python3 -m pytest -k find_orange
 
 **One step further:** publish a `Twist` that turns toward the box. Then your robot looks at it, wherever it stands.
 
+**Extra:** find and repair [bug 9](fix_the_bug.md).
+
 Next: [the robot model and frames](10_model_and_frames.md).

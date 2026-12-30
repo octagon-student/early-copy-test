@@ -118,4 +118,6 @@ python3 -m pytest -k figure_eight        # your score
 Then open Source Control in VS Code: write a message, **Commit**, and **Sync Changes** ([how](03_vscode_and_github.md#5-send-in-your-first-change)). Look at the
 **Actions** tab on GitHub.
 
+**Extra:** find and repair [bug 4](fix_the_bug.md).
+
 Next: [your first subscriber](05_subscriber.md).

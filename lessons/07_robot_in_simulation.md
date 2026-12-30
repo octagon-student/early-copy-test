@@ -120,4 +120,6 @@ Commit and sync it, as in lesson 3.
 - **The robot does not move:** is the simulation paused? Press the play button at the bottom left.
 - **Gazebo closes at once or stays black:** try `LIBGL_ALWAYS_SOFTWARE=1 ros2 launch octagon_sim sim.launch.py`. It uses the processor instead of the graphics card.
 
+**Extra:** find and repair [bug 7](fix_the_bug.md).
+
 Next: [lidar](08_lidar.md).
